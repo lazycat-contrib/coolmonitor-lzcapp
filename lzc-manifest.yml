@@ -8,8 +8,8 @@ application:
       backend: http://coolmonitor:3333/
 services:
   coolmonitor:
-    # upstream: docker.io/star7th/coolmonitor:latest@sha256:64f83e368aba323b64796bc206a71efabc815d75f2eb3699592c94296dc6e2d9
-    image: registry.lazycat.cloud/czyt/star7th/coolmonitor:eef6035308dbfe6d
+    # upstream: docker.io/star7th/coolmonitor:latest@sha256:b50333feeae158c02171c7693d5e86bb11c3f6b33dbaa3c8c6161e6252943b5b
+    image: registry.lazycat.cloud/czyt/star7th/coolmonitor:0b58c0df9fee94c5
     environment:
       - NODE_ENV=production
       - PORT=3333
